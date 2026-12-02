@@ -237,7 +237,7 @@ switch (input) {
                socket.emit("initiate_payment", {
                amount: totalAmount * 100, // Amount in Kobo!
                totalFormatted: totalAmount.toLocaleString(),
-               publicKey: process.env.PAYSTACK_PUBLIC_KEY || "pk_test_cf46e912d27805e4d25142835576f0fc40b4cabd"
+               publicKey: process.env.PAYSTACK_PUBLIC_KEY || "pk_test_key"
 });
              // 2. The bot immediately sends a message confirming the order is placed
         socket.emit("bot_message", {
