@@ -1,5 +1,7 @@
 # Restaurant ChatBot
 
+Live demo: https://your-app-name.onrender.com
+
 A chat-based restaurant ordering app. Customers type numbers to browse a menu, build an order, check out, and pay. Each device gets its own session, so no login is needed. Messages travel over Socket.IO, and payments use a Paystack test account.
 
 ## How to Run Locally
