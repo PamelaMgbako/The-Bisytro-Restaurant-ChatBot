@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><h1>🍽️ The Bisytro ChatBot</h1></title>
+    <style>
+        body {font-family: Arial, sans-serif; background: #f0f2f5; margin: 0; padding: 20px; display: flex; justify-content: center;}
+        .chat-container {width: 100%; max-width: 450px; height: 85vh; background: #ffffff; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); display: flex; flex-direction: column; overflow: hidden;}
+        .chat-header { background: #e65100; color: white; padding: 15px; font-weight: bold; text-align: center;}
+        #chat-box { flex: 1; padding: 15px; overflow-y: auto; display: flex; flex-direction: column; gap: 10px;}
+        .message{max-width: 80%; padding: 10px 14px; border-radius: 12px; white-space: pre-wrap;}
+        .bot-msg{background: #f1f0f0; color: #333; align-self: flex-start;} 
+        .user-msg{background: #e65100; color: white;align-self: flex-end;}
+        .input-area { display: flex; padding: 10px; border-top: 1px solid #ddd;}
+        #message-input { flex: 1; padding: 10px; border: 1px solid #ccc; border-radius: 6px; outline: none;}
+        #send-button {margin-left: 8px; padding: 10px 18px; background: #e65100; color: white; border: none; border-radius: 6px; cursor: pointer; font-weight: bold;}
+
+    </style>
+  </head>
+  <body>
+    <div class="chat-container">
+      <div class="chat-header">🍽️ The Bisytro ChatBot</div>
+      <div id="chat-box"></div>
+      <div class="input-area">
+        <input
+          type="text"
+          id="message-input"
+          placeholder="Type a number here..."
+        />
+        <button id="send-button">Send</button>
+      </div>
+    </div>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="https://js.paystack.co/v1/inline.js"></script>
+    <script src="client.js"></script>
+  </body>
+</html>
